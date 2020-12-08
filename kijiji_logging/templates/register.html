@@ -1,0 +1,32 @@
+<html>
+	<h1> Register</h1>
+	
+	<form method="POST" action="loginPage">
+		{% csrf_token %}
+		
+		<p>
+			{{form.username.label}}
+			{{form.username}}
+		</p>
+		<p>
+			{{form.email.label}}
+			{{form.email}}
+		</p>
+		<p>
+			{{form.password1.label}}
+			{{form.password1}}
+		</p>
+		<p>
+			{{form.password2.label}}
+			{{form.password2}}
+		</p>
+		{{form.errors}}
+		
+		
+		
+		<input type="submit" name="Create User">
+	</form>
+	<p><a href="../loginPage">Sign in</a><p>
+	
+
+</html>

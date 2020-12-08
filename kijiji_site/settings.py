@@ -12,7 +12,7 @@ https://docs.djangoproject.com/en/3.1/ref/settings/
 
 from pathlib import Path
 import os
-import dj_database_url
+#import dj_database_url
 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -29,12 +29,14 @@ SECRET_KEY = '^^cj@2*ez4n1vbl_5_-&x(c-*mg6r_egl_uew&ya+2t2fc^e%1'
 DEBUG = True
 
 ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
+ALLOWED_HOSTS = []
 #ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
 
 
 # Application definition
 
 INSTALLED_APPS = [
+    'kijiji_logging.apps.KijijiLoggingConfig',
     'kijiji_blog.apps.KijijiBlogConfig',
     'django.contrib.admin',
     'django.contrib.auth',
@@ -42,6 +44,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'kijiji_dataModel'
 ]
 
 MIDDLEWARE = [
