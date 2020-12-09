@@ -36,6 +36,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'kijiji_chat.apps.KijijiChatConfig',
     'kijiji_logging.apps.KijijiLoggingConfig',
     'kijiji_blog.apps.KijijiBlogConfig',
     'django.contrib.admin',
@@ -44,7 +45,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'kijiji_dataModel'
+    'kijiji_dataModel',
+    
 ]
 
 MIDDLEWARE = [
@@ -76,7 +78,21 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'kijiji_site.wsgi.application'
+# ASGI_APPLICATION = 'kijiji_site.asgi.application'
+# CHANNEL_LAYERS = {
+    # "default": {
+        # "BACKEND": "channels_redis.core.RedisChannelLayer",
+        # "CONFIG": {
+            # "hosts": [("127.0.0.1", 6379)],
+        # },
+    # },
+# }
 
+# CHANNEL_LAYERS = {
+      # "default": {
+          # "BACKEND": "channels.layers.InMemoryChannelLayer"
+      # }
+ # }
 
 # Database
 # https://docs.djangoproject.com/en/3.1/ref/settings/#databases

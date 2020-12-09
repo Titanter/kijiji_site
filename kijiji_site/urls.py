@@ -15,7 +15,7 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
-from kijiji_logging import views
+from kijiji_logging import views 
 
 urlpatterns = [
     path('logging/',include('kijiji_logging.urls')),
