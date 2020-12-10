@@ -12,7 +12,7 @@ https://docs.djangoproject.com/en/3.1/ref/settings/
 
 from pathlib import Path
 import os
-import dj_database_url
+# import dj_database_url
 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'kijiji_dataModel',
+    'kijiji_chat.apps.KijijiChatConfig'
     
 ]
 
@@ -80,29 +81,29 @@ WSGI_APPLICATION = 'kijiji_site.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/3.1/ref/settings/#databases
 
-DATABASES = {
-
-       'default': {
-
-           'ENGINE': 'django.db.backends.postgresql',
-
-           'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
-           }
-           }
 # DATABASES = {
-   # 'default': {
-   # 'ENGINE': 'django.db.backends.postgresql',
-   # 'NAME': 'postgres',
-   # 'USER': 'postgres',
-   # 'PASSWORD': 'JstnMarDaw22012001',
-   # 'HOST': 'localhost',
-    # 'PORT': '5432',
-   # }
-  # }
+
+       # 'default': {
+
+           # 'ENGINE': 'django.db.backends.postgresql',
+
+           # 'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
+           # }
+           # }
+DATABASES = {
+    'default': {
+    'ENGINE': 'django.db.backends.postgresql',
+    'NAME': 'postgres',
+    'USER': 'postgres',
+    'PASSWORD': 'JstnMarDaw22012001',
+    'HOST': 'localhost',
+     'PORT': '5432',
+    }
+   }
 #heroku settings for postgresql
-db_from_env = dj_database_url.config()
-DATABASES['default'].update(db_from_env)
-DATABASES['default']['CONN_MAX_AGE'] = 500
+# db_from_env = dj_database_url.config()
+# DATABASES['default'].update(db_from_env)
+# DATABASES['default']['CONN_MAX_AGE'] = 500
 
 
 
