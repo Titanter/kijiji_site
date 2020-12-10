@@ -1,1 +1,1 @@
-web: gunicorn kijiji_site.wsgi --log-file -
+web: daphne kijiji_site.wsgi --log-file -

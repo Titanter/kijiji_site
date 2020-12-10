@@ -29,15 +29,14 @@ SECRET_KEY = '^^cj@2*ez4n1vbl_5_-&x(c-*mg6r_egl_uew&ya+2t2fc^e%1'
 DEBUG = True
 
 ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
-#ALLOWED_HOSTS = []
-#ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
+ALLOWED_HOSTS = []
 
 
 # Application definition
 
 INSTALLED_APPS = [
-    #'channels',
-    #'chat',
+    'channels',
+    'chat',
     'kijiji_logging.apps.KijijiLoggingConfig',
     'kijiji_blog.apps.KijijiBlogConfig',
     'django.contrib.admin',
@@ -86,47 +85,47 @@ ASGI_APPLICATION = 'kijiji_site.asgi.application'
          # "BACKEND": "channels.layers.InMemoryChannelLayer"
      # }
  # }
-# CHANNEL_LAYERS = {
-    # "default":{
-        # "BACKEND":"channels_redis.core.RedisChannelLayer",
-        # "CONFIG": {
-            # "hosts": [os.environ.get('REDIS_URL')]
-        # },
-    # },
-# }
-# CACHES = {
-    # "default":{
-    # "BACKEND":"django_redis.cache.RedisCache"
-    # "LOCATION":[os.environ.get('REDIS_URL')],
-    # "OPTIONS": {
-        # "CLIENT_CLASS":"django_redis.client.DefaultClient"
-        # }
-    # }
-# }
+CHANNEL_LAYERS = {
+    "default":{
+        "BACKEND":"channels_redis.core.RedisChannelLayer",
+        "CONFIG": {
+            "hosts": [os.environ.get('REDIS_URL')]
+        },
+    },
+}
+CACHES = {
+    "default":{
+    "BACKEND":"django_redis.cache.RedisCache"
+    "LOCATION":[os.environ.get('REDIS_URL')],
+    "OPTIONS": {
+        "CLIENT_CLASS":"django_redis.client.DefaultClient"
+        }
+    }
+}
 
 
 # Database
 # https://docs.djangoproject.com/en/3.1/ref/settings/#databases
 
-DATABASES = {
-
-      'default': {
-
-          'ENGINE': 'django.db.backends.postgresql',
-
-          'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
-          }
-          }
 # DATABASES = {
-  # 'default': {
-  # 'ENGINE': 'django.db.backends.postgresql',
-  # 'NAME': 'postgres',
-  # 'USER': 'postgres',
-  # 'PASSWORD': 'JstnMarDaw22012001',
-  # 'HOST': 'localhost',
-   # 'PORT': '5432',
-  # }
- # }
+
+      # 'default': {
+
+          # 'ENGINE': 'django.db.backends.postgresql',
+
+          # 'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
+          # }
+          # }
+DATABASES = {
+   'default': {
+   'ENGINE': 'django.db.backends.postgresql',
+   'NAME': 'postgres',
+   'USER': 'postgres',
+   'PASSWORD': 'JstnMarDaw22012001',
+   'HOST': 'localhost',
+    'PORT': '5432',
+   }
+  }
 #heroku settings for postgresql
 # db_from_env = dj_database_url.config()
 # DATABASES['default'].update(db_from_env)
