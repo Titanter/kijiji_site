@@ -12,7 +12,7 @@ https://docs.djangoproject.com/en/3.1/ref/settings/
 
 from pathlib import Path
 import os
-#import dj_database_url
+import dj_database_url
 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -36,8 +36,8 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    'channels',
-    'chat',
+    #'channels',
+    #'chat',
     'kijiji_logging.apps.KijijiLoggingConfig',
     'kijiji_blog.apps.KijijiBlogConfig',
     'django.contrib.admin',
@@ -81,11 +81,11 @@ TEMPLATES = [
 WSGI_APPLICATION = 'kijiji_site.wsgi.application'
 ASGI_APPLICATION = 'kijiji_site.asgi.application'
 
-CHANNEL_LAYERS = {
-     "default": {
-         "BACKEND": "channels.layers.InMemoryChannelLayer"
-     }
- }
+# CHANNEL_LAYERS = {
+     # "default": {
+         # "BACKEND": "channels.layers.InMemoryChannelLayer"
+     # }
+ # }
 # CHANNEL_LAYERS = {
     # "default":{
         # "BACKEND":"channels_redis.core.RedisChannelLayer",
