@@ -1,1 +1,1 @@
-web: gunicorn mon_site.wsgi --log-file -
+web: gunicorn kijiji_site.wsgi --log-file -
