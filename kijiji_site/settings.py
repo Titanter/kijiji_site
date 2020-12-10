@@ -107,25 +107,25 @@ CACHES = {
 # Database
 # https://docs.djangoproject.com/en/3.1/ref/settings/#databases
 
-# DATABASES = {
-
-      # 'default': {
-
-          # 'ENGINE': 'django.db.backends.postgresql',
-
-          # 'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
-          # }
-          # }
 DATABASES = {
-   'default': {
-   'ENGINE': 'django.db.backends.postgresql',
-   'NAME': 'postgres',
-   'USER': 'postgres',
-   'PASSWORD': 'JstnMarDaw22012001',
-   'HOST': 'localhost',
-    'PORT': '5432',
-   }
-  }
+
+       'default': {
+
+           'ENGINE': 'django.db.backends.postgresql',
+
+           'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
+           }
+           }
+# DATABASES = {
+   # 'default': {
+   # 'ENGINE': 'django.db.backends.postgresql',
+   # 'NAME': 'postgres',
+   # 'USER': 'postgres',
+   # 'PASSWORD': 'JstnMarDaw22012001',
+   # 'HOST': 'localhost',
+    # 'PORT': '5432',
+   # }
+  # }
 #heroku settings for postgresql
 # db_from_env = dj_database_url.config()
 # DATABASES['default'].update(db_from_env)
