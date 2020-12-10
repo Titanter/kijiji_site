@@ -29,7 +29,7 @@ application = ProtocolTypeRouter({
     # WebSocket chat handler
     "websocket": AuthMiddlewareStack(
         URLRouter([
-            url(r"^chat/$",ChatConsumer.as_asgi()),
+            url(r"^ws/chat/$",ChatConsumer.as_asgi()),
         ])
     ),
 })
