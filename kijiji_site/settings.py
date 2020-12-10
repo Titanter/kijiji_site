@@ -86,21 +86,12 @@ ASGI_APPLICATION = 'kijiji_site.asgi.application'
      # }
  # }
 CHANNEL_LAYERS = {
-    "default":{
-        "BACKEND":"channels_redis.core.RedisChannelLayer",
+    "default": {
+        "BACKEND": "channels_redis.core.RedisChannelLayer",
         "CONFIG": {
-            "hosts": [os.environ.get('REDIS_URL')]
+            "hosts": [(os.environ.get('REDIS_URL'), 6379)],
         },
     },
-}
-CACHES = {
-    "default":{
-    "BACKEND":"django_redis.cache.RedisCache",
-    "LOCATION": [os.environ.get('REDIS_URL')],
-    "OPTIONS": {
-        "CLIENT_CLASS":"django_redis.client.DefaultClient"
-        }
-    }
 }
 
 
