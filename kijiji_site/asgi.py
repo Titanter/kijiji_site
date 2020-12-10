@@ -9,11 +9,8 @@ https://docs.djangoproject.com/en/3.1/howto/deployment/asgi/
 
 import os
 from django.core.asgi import get_asgi_application
-from channels.asgi import get_channel_layer
 
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'kijiji_site.settings')
-
-channel_layer = get_channel_layer()
 
 django_asgi_app = get_asgi_application()
 
