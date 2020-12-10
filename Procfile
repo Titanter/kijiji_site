@@ -1,1 +1,2 @@
-web: daphne kijiji_site.wsgi --log-file -
+web: daphne kijiji_site.asgi:application
+chatworker: python manage.py runworker --settings=kijiji_site.settings
