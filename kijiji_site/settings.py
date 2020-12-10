@@ -36,7 +36,6 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    'kijiji_chat.apps.KijijiChatConfig',
     'kijiji_logging.apps.KijijiLoggingConfig',
     'kijiji_blog.apps.KijijiBlogConfig',
     'django.contrib.admin',
