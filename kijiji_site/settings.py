@@ -35,8 +35,6 @@ ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
 # Application definition
 
 INSTALLED_APPS = [
-    'channels',
-    'chat',
     'kijiji_logging.apps.KijijiLoggingConfig',
     'kijiji_blog.apps.KijijiBlogConfig',
     'django.contrib.admin',
@@ -78,22 +76,6 @@ TEMPLATES = [
 ]
 
 WSGI_APPLICATION = 'kijiji_site.wsgi.application'
-ASGI_APPLICATION = 'kijiji_site.asgi.application'
-
-# CHANNEL_LAYERS = {
-     # "default": {
-         # "BACKEND": "channels.layers.InMemoryChannelLayer"
-     # }
- # }
-CHANNEL_LAYERS = {
-    "default": {
-        "BACKEND": "channels_redis.core.RedisChannelLayer",
-        "CONFIG": {
-            "hosts": [(os.environ.get('REDIS_URL'), 'redis://localhost:6379')],
-        },
-    },
-}
-
 
 # Database
 # https://docs.djangoproject.com/en/3.1/ref/settings/#databases
