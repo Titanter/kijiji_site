@@ -28,8 +28,8 @@ SECRET_KEY = '^^cj@2*ez4n1vbl_5_-&x(c-*mg6r_egl_uew&ya+2t2fc^e%1'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost:8000','enigmatic-temple-17017.herokuapp.com','127.0.0.1']
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
+#ALLOWED_HOSTS = []
 #ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
 
 
