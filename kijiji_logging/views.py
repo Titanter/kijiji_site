@@ -33,7 +33,6 @@ def registerPage(request):
         form = RegisterForm(request.POST)
         if(form.is_valid()):
             form.save()
-    
     context={'form':form}
     return render(request,'register.html',context)
     

@@ -18,7 +18,7 @@ from django.urls import path,include
 from kijiji_logging import views 
 
 urlpatterns = [
-    #path('chat/',include('kijiji_chat.urls')),
+    path('chat/',include('kijiji_chat.urls')),
     path('logging/',include('kijiji_logging.urls')),
     path('',include('kijiji_blog.urls')),
     path('admin/', admin.site.urls),

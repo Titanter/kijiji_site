@@ -7,9 +7,9 @@ class PMChatRoom(models.Model):
     users = models.ManyToManyField(settings.AUTH_USER_MODEL, help_text="users connected")
 
 class PMMessage(models.Model):
-    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete = models.CASCADE)
+    #user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete = models.CASCADE)
     
-    room = models.ForeignKey(PMChatRoom, on_delete=models.CASCADE)
+    #room = models.ForeignKey(PMChatRoom, on_delete=models.CASCADE)
         
     sent = models.DateTimeField(auto_now_add=True)
     

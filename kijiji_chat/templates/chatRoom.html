@@ -1,0 +1,19 @@
+<html>
+	<h2></h2>
+	<body>
+		
+		{%for item in messages.all %}
+		<p>{{item.content}}<p>
+		{%endfor%}
+		
+		
+		<form method="POST" action="">
+			{% csrf_token %}
+			
+			<p>
+				{{form.message}}
+			</p>
+			<button type="submit" name="Send">Send</Button>
+		</form>
+	</body>
+</html>
