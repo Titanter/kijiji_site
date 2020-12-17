@@ -1,14 +1,17 @@
 from django.db import models
 from django.conf import settings
-from kijiji_dataModel.models import User
+from django.contrib.auth.models import User
 # Create your models here.
 class PMChatRoom(models.Model):
     room_id = models.AutoField(primary_key=True)
     
-    users = models.ManyToManyField(User, help_text="users connected")
+class PMChatUsers(models.Model):
+    room = models.ForeignKey(PMChatRoom, on_delete=models.CASCADE, default =1)
+    
+    users = models.ForeignKey(User, on_delete = models.CASCADE, default =1)
 
 class PMMessage(models.Model):
-    user = models.ForeignKey(User, on_delete = models.CASCADE)
+    user = models.ForeignKey(User, on_delete = models.CASCADE, default =1)
     
     room = models.ForeignKey(PMChatRoom, on_delete=models.CASCADE, default =1)
         

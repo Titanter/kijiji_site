@@ -1,26 +1,13 @@
 from django.db import models
 from django.contrib.postgres.fields import ArrayField
+from django.contrib.auth.models import User
 from django.conf import settings
 # Create your models here.
-class User(models.Model):
-    #user_id = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete = models.CASCADE)
-    user_id = models.AutoField(primary_key=True)
-    
-    first_name = models.CharField(max_length=20)
-    
-    last_name = models.CharField(max_length=40)
-    
-    date_of_birth = models.DateField()
-    
-    status = models.CharField(max_length=20)
-    
-    password = models.CharField(max_length=20)
-    
-    email = models.CharField(max_length=40)
-    
-    account_balance = models.DecimalField(decimal_places=2,max_digits=3)
-    
-    item_list = ArrayField(models.CharField(max_length=25),size=20)
+class kijiji_user(models.Model):
+    user = models.OneToOneField(User, on_delete=models.CASCADE)
+    status = models.CharField(max_length=20,null=True)
+    account_balance = models.DecimalField(decimal_places=2,max_digits=3,null=True)
+    item_list = ArrayField(models.CharField(max_length=25),size=20,null=True)
     
 
 class Item(models.Model):
