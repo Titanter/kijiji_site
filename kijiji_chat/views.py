@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from kijiji_dataModel.models import kijiji_user
+from kijiji_dataModel.models import Profile
 from  .models import PMMessage,PMChatRoom, PMChatUsers
 from .forms import PMMessageForm
 from django import http
@@ -21,9 +21,9 @@ def createNewRoom():
 
 def chatRoom(request):
     
-    createNewRoom()
+    #createNewRoom()
     
-    sender = kijiji_user.objects.get(username='test_user')
+    sender = Profile.objects.get(username='test_user')
     
     chatUser = PMChatUsers.objects.get(users = sender)
     
