@@ -15,11 +15,14 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
-from kijiji_logging import views 
+from kijiji_logging import views
+from django.conf.urls import url
+from . import settings
 
 urlpatterns = [
     path('chat/',include('kijiji_chat.urls')),
     path('logging/',include('kijiji_logging.urls')),
     path('',include('kijiji_blog.urls')),
+    url('logout/', views.logoutView, name='logout'),
     path('admin/', admin.site.urls),
 ]

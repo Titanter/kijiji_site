@@ -3,39 +3,45 @@ from django.contrib.auth.forms import UserCreationForm
 from django.contrib import messages
 from django.contrib.auth import authenticate, login, logout
 
+
 from .forms import RegisterForm
 # Create your views here.
 def loginPage(request):
-
+    #checks if the page was submitted
     if request.method == 'POST':
         username = request.POST.get('username')
         password = request.POST.get('password')
-        
+        #authenticates the user
         user = authenticate(request, username=username, password=password)
         
         if user is not None:
+        #logins user and sends it back to home page
             login(request, user)
-            
-            
+            return redirect('../../')
         else:
-            messages.info(request, 'Username or password is incorrect')
+            messages.error(request, 'Username or password is incorrect')
             
-    else:
-        return render(request,'login.html')
+    #else:
+    #    return render(request,'login.html')
         
-    context={}
-    return render(request,'login.html',context)
-    
+    #context={}
+    return render(request,'login.html')
+#Registers the user
 def registerPage(request):
     form = RegisterForm()
-    
+    #checks if form is submitted
     if request.method == 'POST':
         form = RegisterForm(request.POST)
         if(form.is_valid()):
+            #registers user and returns to loginpage
             form.save()
+            return redirect('../loginPage')
+            
     context={'form':form}
     return render(request,'register.html',context)
     
-# def logoutUser(request):
-    # logout(request)
-    # return redirect('')
+#Logs out the current user
+def logoutView(request):
+    logout(request)
+    print('logout done')
+    return redirect('../../')

@@ -1,5 +1,6 @@
 from django.urls import path
 from . import views
 urlpatterns = [
-    path('',views.chatRoom, name='chat'),
+    path('',views.index),
+    path('<str:username>/',views.chatRoom, name='room'),
     ]
