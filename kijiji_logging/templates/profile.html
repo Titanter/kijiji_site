@@ -1,0 +1,22 @@
+{% load static %}
+<html>
+
+<link rel="stylesheet" type="text/css" href="{% static 'styles/login.css' %}">
+	<h1> {{profile}}</h1>
+	
+	<img src="../../{{imgsrc}}" width="250" height="250">
+	<p>First Name : {{profile.first_name}}</p>
+	<p>Last Name : {{profile.last_name}}</p>
+	<p>Email : {{profile.email}}</p>
+	<p>Date Joined: {{profile.date_joined}}</p>
+	{% block content %}
+	<form method='POST' enctype="multipart/form-data">
+		{%csrf_token%}
+		{{form.as_p}}
+		<button type="submit" name = "upload_photo">Upload</button>
+	</form>
+	{% endblock %}
+	
+	<p><a href="../resetPassword">Reset password</a><p>
+	<p><a href="../../">Home</a><p>
+</html>

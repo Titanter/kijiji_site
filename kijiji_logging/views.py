@@ -1,7 +1,11 @@
 from django.shortcuts import render, redirect
 from django.contrib import messages
 from django.contrib.auth import authenticate, login, logout
-from .forms import RegisterForm
+from .forms import RegisterForm, UpdateForm
+from kijiji_dataModel.models import Profile
+from django.contrib.auth.models import User
+from django.contrib.auth import update_session_auth_hash
+from django.contrib.auth.forms import PasswordChangeForm
 # Create your views here.
 def loginPage(request):
     #checks if the page was submitted
@@ -42,3 +46,36 @@ def registerPage(request):
 def logoutView(request):
     logout(request)
     return redirect('../../')
+
+def resetPassword(request):
+    if request.method == 'POST':
+        form = PasswordChangeForm(request.user, request.POST)
+        if form.is_valid():
+            user = form.save()
+            update_session_auth_hash(request, user)  # Important!
+            messages.success(request, 'Your password was successfully updated!')
+            return redirect('change_password')
+        else:
+            messages.error(request, 'Please correct the error below.')
+    else:
+        form = PasswordChangeForm(request.user)
+    return render(request, 'change_password.html', {
+        'form': form
+    })
+
+
+def EditView(request):
+  
+    instance = Profile.objects.get(user=request.user)
+    user_instance = User.objects.get(id=request.user.id)
+    
+    if request.method == 'POST':
+        form = UpdateForm(request.POST,request.FILES,instance=instance)
+        if form.is_valid():
+            form.save()
+            return redirect('../profilePage')
+    else:
+        passform=PasswordChangeForm(request.user)
+        form = UpdateForm()
+    return render(request, 'profile.html',{'form':form, 'imgsrc':instance.profile_image, 'profile':user_instance})
+    

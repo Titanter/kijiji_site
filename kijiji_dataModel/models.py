@@ -15,7 +15,7 @@ class Profile(models.Model):
     status = models.CharField(max_length=20,null=True)
     account_balance = models.DecimalField(decimal_places=2,max_digits=3,null=True)
     item_list = ArrayField(models.CharField(max_length=25),size=20,null=True)
-    profile_image = models.ImageField(upload_to=get_image_path, blank=True, null=True)
+    profile_image = models.ImageField(upload_to = 'staticfiles/profile_picture', blank=True, null=True)
 
 @receiver(post_save, sender=User)
 def create_user_profile(sender, instance, created, **kwargs):
@@ -26,8 +26,7 @@ def create_user_profile(sender, instance, created, **kwargs):
 def save_user_profile(sender, instance, **kwargs):
     instance.profile.save()
 
-    
-
+   
 class Item(models.Model):
     owner = models.CharField(max_length=20)
     #images = models.
