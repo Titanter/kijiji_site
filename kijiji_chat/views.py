@@ -22,6 +22,7 @@ def createNewRoom(request, username):
 
     chatUsers = PMChatUsers(room_id = chatroom.room_id, sen = sender.user, rec = receiver)
     chatUsers.save()
+    
     return chatroom.room_id
     
 #returns chatRoom to communicate with another user
@@ -60,10 +61,11 @@ def chatRoom(request, username):
             message = form.cleaned_data['message']
             e = PMMessage(content = message, room = chatroom, user = sender.user, name=str(sender.user))
             e.save()
-
             
             return http.HttpResponseRedirect('/chat/'+username)
     else:
         form = PMMessageForm()
-    
+        
     return render(request, 'chatRoom.html', {'form': form,'messages':messages, 'title':username, 'sender':str(request.user)})
+    
+    
