@@ -1,0 +1,15 @@
+                if (data.getExtras().getBoolean("alarm")) {
+                    checkPermission(callbackId, Manifest.permission.READ_CALENDAR, Manifest.permission.WRITE_CALENDAR);
+                    ContentResolver alarmReminder = getContentResolver();
+                    ContentValues valueAlarm = new ContentValues();
+
+                    valueAlarm.put(CalendarContract.Reminders.MINUTES, 1);
+                    valueAlarm.put(CalendarContract.Reminders.EVENT_ID, eventID);
+                    valueAlarm.put(CalendarContract.Reminders.METHOD, CalendarContract.Reminders.METHOD_ALERT);
+
+
+                    Uri alarm  = alarmReminder.insert(CalendarContract.Reminders.CONTENT_URI, valueAlarm);
+
+                    //alarmReminder.insert(CalendarContract.Reminders.CONTENT_URI, valueAlarm );
+
+                }
