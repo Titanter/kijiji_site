@@ -7,7 +7,8 @@ from django import http
 # Create your views here.
 #returns lobby of the chat
 def index(request):
-    return render(request, 'lobby.html')
+    users = User.objects.all().exclude(id = request.user.id);
+    return render(request, 'lobby.html', {'users':users})
 
 #createNewRoom with new user
 def createNewRoom(request, username):

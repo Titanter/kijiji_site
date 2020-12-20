@@ -31,7 +31,11 @@ input[type=button] {
 script found online to submit it to the chat view
 -->
 <body>
-    Who would you like to chat with?<br>
+    <p>Who would you like to chat with?</p>
+	{%for user in users %}
+		<p><b>{{user.username}}</b></p>
+	{%endfor%}
+	<br>
     <input id="username-input" type="text" size="100"><br>
     <input id="username-submit" type="button" value="Enter">
 	
