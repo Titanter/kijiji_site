@@ -7,9 +7,22 @@
 		{% if user.is_authenticated %}
 			Hi {{ user.username }}!
 			<p><a href="{% url 'logout' %}">Log Out</a></p>
+			<p><a href="../logging/profilePage"> Profile</a></p>
 		{% else %}
 			<p>You are not logged in</p>
 			<a href="../logging/loginPage">Log In</a>
+		{% endif %}
+		
+		{% if user.is_authenticated%}
+		<p><a href="blog/myItems/">My Items</a><p>
+		{% endif %}
+		
+		{% if user.is_authenticated%}
+		<p><a href="blog/allItems/">All Items</a><p>
+		{% endif %}
+		
+		{% if user.is_authenticated%}
+		<p><a href="blog/toBuyItems/">Items to Buy</a><p>
 		{% endif %}
 		
 	</body>

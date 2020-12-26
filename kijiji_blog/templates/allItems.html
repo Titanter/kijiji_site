@@ -1,0 +1,13 @@
+{% extends "base_items.html" %}
+
+{% block title %}All Items{% endblock %}
+
+{% block items %}
+    {%for item in items %}
+		<li>
+    		<div>
+        		<p><a href="{% url 'singleItem' item.id %}">{{ item.title }}</a><p>
+    		</div>
+		</li>
+	{%endfor%}
+{% endblock %}

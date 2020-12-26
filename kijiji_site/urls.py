@@ -17,6 +17,8 @@ from django.contrib import admin
 from django.urls import path,include
 from kijiji_logging import views
 from django.conf.urls import url
+from django.contrib.auth import views as auth_views
+from django.contrib.auth.forms import PasswordResetForm
 from . import settings
 
 urlpatterns = [

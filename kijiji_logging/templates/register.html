@@ -5,29 +5,43 @@
 	<h1> Register</h1>
 	
 	<form method="POST">
+	<div class="container">
 		{% csrf_token %}
 		
 		<p>
-			{{form.username.label}}:
+			{{form.username.label}}:</p>
 			{{form.username}}
-		</p>
+		
 		<p>
-			{{form.email.label}}:
+			{{form.email.label}}:</p>
 			{{form.email}}
-		</p>
+		
 		<p>
-			{{form.password1.label}}:
+			{{form.password1.label}}:</p>
 			{{form.password1}}
-		</p>
+		
 		<p>
 			{{form.password2.label}}:
-			{{form.password2}}
 		</p>
+		{{form.password2}}
+		
+		<p>
+			{{form.first_name.label}}:</p>
+			{{form.first_name}}
+		
+		<p>
+		<p>
+			{{form.last_name.label}}:</p>
+			{{form.last_name}}
+		
+		<p>
+		<br>
 		{{form.errors}}
 		
 		
 		
 		<input type="submit" name="Create User">
+		</div>
 	</form>
 	<p><a href="../loginPage">Sign in</a><p>
 	
