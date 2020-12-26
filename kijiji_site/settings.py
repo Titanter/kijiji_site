@@ -29,7 +29,7 @@ SECRET_KEY = '^^cj@2*ez4n1vbl_5_-&x(c-*mg6r_egl_uew&ya+2t2fc^e%1'
 DEBUG = True
 
 ALLOWED_HOSTS = ['localhost:8000','.herokuapp.com','127.0.0.1']
-#ALLOWED_HOSTS = []
+ALLOWED_HOSTS = []
 
 
 # Application definition
@@ -81,29 +81,29 @@ WSGI_APPLICATION = 'kijiji_site.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/3.1/ref/settings/#databases
 
-DATABASES = {
-
-       'default': {
-
-           'ENGINE': 'django.db.backends.postgresql',
-
-           'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
-           }
-           }
 # DATABASES = {
-#     'default': {
-#     'ENGINE': 'django.db.backends.postgresql',
-#     'NAME': 'postgres',
-#     'USER': 'postgres',
-#     'PASSWORD': 'JstnMarDaw22012001',
-#     'HOST': 'localhost',
-#      'PORT': '5432',
-#     }
-#    }
+
+       # 'default': {
+
+           # 'ENGINE': 'django.db.backends.postgresql',
+
+           # 'NAME': os.path.join(BASE_DIR, 'db.postgresql'),
+           # }
+           # }
+DATABASES = {
+    'default': {
+    'ENGINE': 'django.db.backends.postgresql',
+    'NAME': 'postgres',
+    'USER': 'postgres',
+    'PASSWORD': 'JstnMarDaw22012001',
+    'HOST': 'localhost',
+     'PORT': '5432',
+    }
+   }
 #heroku settings for postgresql
-db_from_env = dj_database_url.config()
-DATABASES['default'].update(db_from_env)
-DATABASES['default']['CONN_MAX_AGE'] = 500
+# db_from_env = dj_database_url.config()
+# DATABASES['default'].update(db_from_env)
+# DATABASES['default']['CONN_MAX_AGE'] = 500
 
 
 
@@ -143,16 +143,16 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/3.1/howto/static-files/
 # The absolute path to the directory where collectstatic will collect static files for deployment.
 #STATIC_ROOT = BASE_DIR / 'staticfiles'  #. os.path.join(BASE_DIR, 'staticfiles')
-#STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/3.1/howto/static-files/
 
-STATIC_URL = '/staticfiles/'
+STATIC_URL = '/static/'
 LOGOUT_REDIRECT_URL = '/'
 # Extra places for collectstatic to find static files.
-STATICFILES_DIRS = (
-    os.path.join(BASE_DIR, 'staticfiles'),
-)
+# STATICFILES_DIRS = (
+#     os.path.join(BASE_DIR, 'staticfiles'),
+# )
 
