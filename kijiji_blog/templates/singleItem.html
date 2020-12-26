@@ -1,0 +1,24 @@
+<html>
+	<body>
+        <p><b>{{title}}</b></p>
+        <p><b>{{owner}}</b></p>
+        <p><b>{{price}}</b></p>
+        <p><b>{{description}}</b></p>
+        
+        {% if liked%}
+        	<input type="checkbox" id="liked" checked="checked">
+        {% else %}
+        	<input type="checkbox" id="liked">
+        {%endif%}
+        	
+        <label>Liked</label><br>
+        
+        {% if bought%}
+        	<input type="checkbox" id="bought" checked="checked">
+        {% else %}
+        	<input type="checkbox" id="bought">
+        {%endif%}
+        	
+        <label>To Buy</label><br>
+	</body>
+</html>
