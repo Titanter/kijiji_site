@@ -19,7 +19,6 @@ from kijiji_logging import views
 from django.conf.urls import url
 from django.contrib.auth import views as auth_views
 from django.contrib.auth.forms import PasswordResetForm
-from django.contrib.staticfiles.urls import staticfiles_urlpatterns
 from . import settings
 
 urlpatterns = [
@@ -29,4 +28,3 @@ urlpatterns = [
     url('logout/', views.logoutView, name='logout'),
     path('admin/', admin.site.urls),
 ]
-urlpatterns +=  staticfiles_urlpatterns()
