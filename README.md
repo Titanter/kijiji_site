@@ -39,5 +39,5 @@ Tian-Su & Marian:
 - Items to be bought by the current user can be displayed as a list.
 - Items in a list each lead to a dedicated page, listing details such as the owner, the price, the
 description, as well as if the item has been liked or bought by the user.
-- 
+- Added style and background image for all pages.
 >>>>>>> 9a8f40f2cee2ee7efe2ee4556af007902808d397
