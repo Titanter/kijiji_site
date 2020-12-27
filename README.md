@@ -21,8 +21,6 @@ another user.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
 
 Alex:
-
--Each individual item in the Blog redirects to a private chatroom with the item's owner.
 -Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
 
 Tian-Su & Marian:
