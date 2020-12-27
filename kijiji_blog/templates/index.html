@@ -1,7 +1,10 @@
+{% load static %}
 <html>
+
+    <link rel="stylesheet" type="text/css" href="{% static 'styles/index.css' %}">
 	<body>
 		{% if user.is_authenticated%}
-		<p><a href="../chat">Chat</a><p>
+		<p id="chat"><a href="../chat">Chat</a><p>
 		{% endif %}
 		
 		{% if user.is_authenticated %}

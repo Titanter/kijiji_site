@@ -5,14 +5,21 @@ And then to import the database using the csv file of the database.
 
 
 State of the project:
---
+
 Work done by Justin:
 
 -The logging (forms), signing in and signing up, is currently accessible. 
 -The app allows you to update your profile picture and update you password.
 -profile displays user information
+
+-The chat allows you to communicate with users with their username. Blog is incomplete so, the plan was to have a link under every item to chat with
+another user.
+
+-The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
+
 -The chat allows you to communicate with users, connecting using their username.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
+
 Alex:
 -Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
 
@@ -22,4 +29,6 @@ Tian-Su & Marian:
 - Items to be bought by the current user can be displayed as a list.
 - Items in a list each lead to a dedicated page, listing details such as the owner, the price, the
 description, as well as if the item has been liked or bought by the user.
-- 
+- Added style and background image for all pages.
+
+
