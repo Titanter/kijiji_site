@@ -20,8 +20,9 @@ another user.
 -The chat allows you to communicate with users, connecting using their username.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
 Alex:
-<<<<<<< HEAD
+
 -Each individual item in the Blog redirects to a private chatroom with the item's owner.
+-Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
 
 Tian-Su & Marian:
 - All items can be displayed as a list.
@@ -31,6 +32,4 @@ Tian-Su & Marian:
 description, as well as if the item has been liked or bought by the user.
 - Added style and background image for all pages.
 
-=======
--Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
->>>>>>> 8e741b7221922958ed356fb5f269894f01d0753a
+
