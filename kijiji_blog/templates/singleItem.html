@@ -1,24 +1,41 @@
 <html>
+    <head>
+        {% if item%}
+            <title>{{title}}</title>
+        {% else %}
+            <title>No item</title>
+        {%endif%}
+    </head>
+    
 	<body>
-        <p><b>{{title}}</b></p>
-        <p><b>{{owner}}</b></p>
-        <p><b>{{price}}</b></p>
-        <p><b>{{description}}</b></p>
-        
-        {% if liked%}
-        	<input type="checkbox" id="liked" checked="checked">
+	
+    	{% if item%}
+	
+            <h2><b>Item: {{title}}</b></h2>
+            <p><b>Owner: {{owner}}</b></p>
+            <p><b>Price: {{price}} $</b></p>
+            <p><b>Description: {{description}}</b></p>
+            <p><a href="{% url 'chatRoom' item.owner %}">Talk to {{ item.owner }}</a></p>           
+            {% if liked%}
+            	<input type="checkbox" id="liked" checked="checked">
+            {% else %}
+            	<input type="checkbox" id="liked">
+            {%endif%}
+            	
+            <label>Liked</label><br>
+            
+            {% if bought%}
+            	<input type="checkbox" id="bought" checked="checked">
+            {% else %}
+            	<input type="checkbox" id="bought">
+            {%endif%}
+            	
+            <label>To Buy</label><br>
+            
         {% else %}
-        	<input type="checkbox" id="liked">
+            <h2><b>No item</b></h2>
+            <p><b>This item does not exist anymore</b></p>
         {%endif%}
-        	
-        <label>Liked</label><br>
         
-        {% if bought%}
-        	<input type="checkbox" id="bought" checked="checked">
-        {% else %}
-        	<input type="checkbox" id="bought">
-        {%endif%}
-        	
-        <label>To Buy</label><br>
 	</body>
 </html>
