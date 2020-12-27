@@ -13,14 +13,5 @@ Work done by Justin:
 -profile displays user information
 -The chat allows you to communicate with users, connecting using their username.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
-
 Alex:
--Each individual item in the Blog redirects to a private chatroom with the item's owner.
-
-Tian-Su & Marian:
-- All items can be displayed as a list.
-- Items owned by the current logged user can be displayed as a list.
-- Items to be bought by the current user can be displayed as a list.
-- Items in a list each lead to a dedicated page, listing details such as the owner, the price, the
-description, as well as if the item has been liked or bought by the user.
-- 
+-Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
