@@ -6,5 +6,4 @@ urlpatterns = [
     path('blog/allItems/',views.allItems, name='allItems'),
     path('blog/toBuyItems/',views.toBuyItems, name='toBuyItems'),
     path('blog/<int:id>/',views.singleItem, name='singleItem'),
-    path('chat/<str:owner>/',views.chatRoom, name='chatRoom'),
     ]

@@ -19,20 +19,14 @@ def toBuyItems(request):
 
 def singleItem(request, id):
     item = Item.objects.get(id = id)
+    title = item.title
+    owner = item.owner
+    price = item.price
+    description = item.description
+    liked = item.liked
+    bought = item.bought
     
-    if item is not None:
-        
-        title = item.title
-        owner = item.owner
-        price = item.price
-        description = item.description
-        liked = item.liked
-        bought = item.bought
-        
-        return render(request, 'singleItem.html', {'item': item, 'title': title, 'owner': owner, 'price': price, 'description': description, 'liked': liked, 'bought': bought})
+    #return render(request, 'singleItem.html', {'item':item})
     
-    else:
-        return (request, 'singleItem.html', {'item':item})
-
-def chatRoom(request, owner):
-    return render(request, 'chatRoom.html', owner)
+    return render(request, 'singleItem.html', {'item': item, 'title': title, 'owner': owner, 'price': price, 'description': description, 'liked': liked, 'bought': bought})
+    
