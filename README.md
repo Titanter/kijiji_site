@@ -15,3 +15,11 @@ Work done by Justin:
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
 Alex:
 -Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
+
+Tian-Su & Marian:
+- All items can be displayed as a list.
+- Items owned by the current logged user can be displayed as a list.
+- Items to be bought by the current user can be displayed as a list.
+- Items in a list each lead to a dedicated page, listing details such as the owner, the price, the
+description, as well as if the item has been liked or bought by the user.
+- 
