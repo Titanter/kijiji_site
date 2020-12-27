@@ -19,6 +19,7 @@ another user.
 
 -The chat allows you to communicate with users, connecting using their username.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
+
 Alex:
 
 -Each individual item in the Blog redirects to a private chatroom with the item's owner.
