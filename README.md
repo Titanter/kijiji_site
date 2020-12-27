@@ -14,3 +14,5 @@ Work done by Justin:
 -The chat allows you to communicate with users with their username. Blog is incomplete so, the plan was to have a link under every item to chat with
 another user, sending the username to the chat lobby.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
+Alex:
+-Each individual item in the Blog redirects to a private chatroom with the item's owner.
