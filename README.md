@@ -12,3 +12,5 @@ Work done by Justin:
 -profile displays user information
 -The chat allows you to communicate with users, connecting using their username.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
+Alex:
+-Individual item's pages lets the user chat with the owner of the item, provided the current user isn't actually the owner of the item.
