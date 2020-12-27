@@ -7,6 +7,7 @@ And then to import the database using the csv file of the database.
 State of the project:
 --
 Work done by Justin:
+
 -The logging (forms), signing in and signing up, is currently accessible. 
 -The app allows you to update your profile picture and update you password.
 -profile displays user information
