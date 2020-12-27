@@ -10,6 +10,5 @@ Work done by Justin:
 -The logging (forms), signing in and signing up, is currently accessible. 
 -The app allows you to update your profile picture and update you password.
 -profile displays user information
--The chat allows you to communicate with users with their username. Blog is incomplete so, the plan was to have a link under every item to chat with
-another user, sending the username to the chat lobby.
+-The chat allows you to communicate with users, connecting using their username.
 -The chat saves messages between users and retrieves newly sent ones, to simulate real time messaging.
