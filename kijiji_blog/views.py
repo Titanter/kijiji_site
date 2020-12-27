@@ -33,3 +33,6 @@ def singleItem(request, id):
     
     else:
         return (request, 'singleItem.html', {'item':item})
+
+def chatRoom(request, owner):
+    return render(request, 'chatRoom.html', owner)
