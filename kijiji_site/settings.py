@@ -95,7 +95,7 @@ DATABASES = {
     'ENGINE': 'django.db.backends.postgresql',
     'NAME': 'postgres',
     'USER': 'postgres',
-    'PASSWORD': 'JstnMarDaw22012001',
+    'PASSWORD': '130013098',
     'HOST': 'localhost',
      'PORT': '5432',
     }
